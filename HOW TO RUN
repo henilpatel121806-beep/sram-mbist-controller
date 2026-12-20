@@ -1,0 +1,6 @@
+How to Run
+Open the Project: Launch AMD Vivado and open sram_mbist_verif.xpr.
+
+Run Simulation: In the Flow Navigator, select Run Simulation > Run Behavioral Simulation (or Run Post-Implementation Timing Simulation after synthesis/implementation) using XSim.
+
+Inspect Results: Check the Tcl Console for the automated scoreboard pass/fail summary (24/24 passing runs) and view the functional coverage report.
